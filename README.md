@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm ConnorYorkYF76 🌱
 
-<!--
-**ConnorYorkYF76/ConnorYorkYF76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Indonesian & Serbian
 
-Here are some ideas to get you started:
+> Hi, I'm a test automation engineer. Enjoys writing Julia. Speaks Ukrainian & Norwegian. Big on street photography.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 🧪 Exploring type systems
+- 🔨 Building an open-source library
+- 📍 Around Guadalajara, Mexico
+
+### About me
+
+- 🗣️ Native Mandarin, conversational English
+- 📍 Based in Guadalajara, Mexico
+- 🔭 Currently building a tool that scratches my own itch
+
+### Toolbox
+
+- C#
+- Swift
+- C++ & Python
+- Python & pandas
+- SQL
+- Kotlin
